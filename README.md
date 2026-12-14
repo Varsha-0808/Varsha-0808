@@ -1,7 +1,12 @@
 
 <div align="center">
 
-# ✨ VARSHA S
+<h1>
+  <span style="color:#A855F7;">VARSHA</span>
+  <span style="color:#7C3AED;"> S</span>
+</h1>
+
+<h3>AI & MACHINE LEARNING STUDENT | SOFTWARE DEVELOPER</h3>
 
 ### AI & MACHINE LEARNING STUDENT | SOFTWARE DEVELOPER
 

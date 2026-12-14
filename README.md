@@ -1,10 +1,7 @@
 
 <div align="center">
 
-<h1>
-  <span style="color:#E0115F;">VARSHA</span>
-  <span style="color:#E0115F;"> S</span>
-</h1>
+$$ \Huge \color{#E0115F} \textbf{VARSHA S} $$
 
 ### AI & MACHINE LEARNING STUDENT | SOFTWARE DEVELOPER
 

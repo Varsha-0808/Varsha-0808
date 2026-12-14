@@ -2,7 +2,7 @@
 <!-- HEADER BANNER -->
 <div align="center">
   <a href="https://github.com/Varsha-0808">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=E0115F&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+VARSHA+S+%F0%9F%91%8B;AI+%26+ML+Student" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=E0115F&center=true&vCenter=true&width=500&lines= Hi+there%2C+I'm+VARSHA+S+%F0%9F%91%8B;AI+%26+ML+Student" alt="Typing SVG" />
   </a>
 
   <h3>AI & MACHINE LEARNING STUDENT</h3>

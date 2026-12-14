@@ -7,7 +7,7 @@ $$ \Huge \color{#E0115F} \textbf{VARSHA S} $$
 
 💻 Building Ideas Into Real-World Solutions
 
-[https://www.linkedin.com/in/varsha-santhakumar-2274bb333/](YOUR_LINKEDIN_URL) • [https://github.com/Varsha-0808](YOUR_GITHUB_URL) • [varshassyv@gmail.com](EMAIL)
+[LinkedIn](https://www.linkedin.com/in/varsha-santhakumar-2274bb333/) • [GitHub](https://github.com/Varsha-0808) • [Email](mailto:varshassyv@gmail.com)
 
 </div>
 

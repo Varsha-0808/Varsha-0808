@@ -2,8 +2,8 @@
 <div align="center">
 
 <h1>
-  <span style="color:#A855F7;">VARSHA</span>
-  <span style="color:#E8A0BF;"> S</span>
+  <span style="color:#E0115F;">VARSHA</span>
+  <span style="color:#E0115F;"> S</span>
 </h1>
 
 ### AI & MACHINE LEARNING STUDENT | SOFTWARE DEVELOPER

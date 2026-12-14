@@ -3,9 +3,8 @@
 
 <h1>
   <span style="color:#A855F7;">VARSHA</span>
-  <span style="color:#7C3AED;"> S</span>
+  <span style="color:#E8A0BF;"> S</span>
 </h1>
-img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=150&text=VARSHA%20S&fontSize=65&fontColor=A855F7&animation=fadeIn&fontAlignY=55" width="100%"/>
 
 ### AI & MACHINE LEARNING STUDENT | SOFTWARE DEVELOPER
 

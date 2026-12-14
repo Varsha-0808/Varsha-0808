@@ -20,8 +20,6 @@ Hello! I'm Varsha, a third-year B.Tech Artificial Intelligence and Machine Learn
 - 🎓 B.Tech – Artificial Intelligence & Machine Learning
 - 💡 Interested in Software Development and AI/ML
 - 🐍 Programming with Python
-- 🗄️ Knowledge of SQL and OpenCV
-- 🚀 Currently learning Backend Development
 - 🤝 Open to Internship Opportunities
 
 ---

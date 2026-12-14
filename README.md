@@ -71,19 +71,6 @@ Hello! I'm Varsha, a third-year B.Tech Artificial Intelligence and Machine Learn
 - 🌟 Secretary – Phoenix Club.
 - 🤝 Smart India Hackathon Volunteer.
 
----
-
-## 📊 GITHUB STATISTICS
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
-</p>
-
----
 
 ## 📫 CONNECT WITH ME
 

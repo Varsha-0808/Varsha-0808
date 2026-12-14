@@ -87,12 +87,12 @@ Hello! I'm Varsha, a third-year B.Tech Artificial Intelligence and Machine Learn
 
 ## 📫 CONNECT WITH ME
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
-- GitHub: YOUR_GITHUB_URL
+- LinkedIn: https://www.linkedin.com/in/varsha-santhakumar-2274bb333/
+- Email: varshassyv@gmail.com
+- GitHub: https://github.com/Varsha-0808/
 
 <div align="center">
 
-### "Dream. Learn. Build. Achieve." 🚀
+
 
 </div>
